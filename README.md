@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ahmad Saeed 👋
 
-<!--
-**ahmadsaeed-bit/ahmadsaeed-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BS Data Science student at **Superior University**, interested in data science, artificial intelligence, and building practical web applications.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Python, SQL, HTML, CSS, JavaScript
+- **Web development:** Flask, SQLAlchemy, Jinja2
+- **Data & AI:** Jupyter Notebook, data analysis, machine learning, generative AI
+
+## Featured projects
+
+- [Gym Management System](https://github.com/ahmadsaeed-bit/gym-management-system) — A Flask-based gym and athletic club management system covering members, memberships, payments, attendance, trainers, workouts, classes, equipment, expenses, and reports.
+- [Hashtag Generator](https://github.com/ahmadsaeed-bit/pai-hashtag-generator) — A Python project that generates relevant hashtags for social media content.
+- [Inventory Management System](https://github.com/ahmadsaeed-bit/inventory-management-system) — An inventory management project with supporting project documentation.
+- [Data Science Final Project](https://github.com/ahmadsaeed-bit/data-science-final-project) — My final data science course project.
+
+## Currently learning
+
+Advanced statistics, applied AI, and full-stack web development with Flask.
